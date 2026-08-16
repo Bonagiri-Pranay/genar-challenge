@@ -1,0 +1,5 @@
+safetyreportid,patient_patientonsetage,patient_patientsex,occurcountry,patient_reaction_reactionmeddraft,seriousnessdeath,seriousnesshospitalization,receivedate
+101,34,female,US,Nausea,,,2026-01-01
+102,62,male,DE,Fatigue,,1,2026-01-05
+102,62,male,DE,Dizziness,,1,2026-01-05
+103,50,female,US,Headache,,,2026-02-01
